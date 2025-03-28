@@ -1,3 +1,8 @@
-Welcome to the GermanHCI wiki page!
+# Welcome to the GermanHCI Community Website!
 
-This page contains general information regarding the code behind the site. For any changes, kindly refer the content in this page.
+Our goal is to make it easy for you to contribute content. Simply add or update text documents, and the website will update automatically—**no coding required!**
+
+This wiki will guide you through the process, ensuring you can add or update content effortlessly. 
+
+**Let’s get started!**
+
