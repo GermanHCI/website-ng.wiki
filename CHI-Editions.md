@@ -8,9 +8,11 @@ The website compiles information about past CHI editions on the Editions page. E
 The front matter (the section at the top) should not be edited. It contains essential settings for displaying the page correctly.
 The content below the front matter can be updated to include new CHI editions.
 
+
 ### How to Add a New CHI Edition
 
 To add a new CHI edition, follow this format:
+
 ```
  - [YEAR – German HCI @ CHI in LOCATION](editions/YEAR)
 ```
@@ -24,6 +26,8 @@ Example:
 ```
 - [2024 – German HCI @ CHI in Honolulu, Hawaiʻi, USA](editions/2024)
 ```
+
+
 
 ## Each Edition’s Page
 
@@ -46,6 +50,7 @@ image: CHIXXXX.png  # Optional
 ---
 ```
 
+
 ### ✅ Editable Fields:
 
 * **title:** Update with the correct year and location.
@@ -56,7 +61,8 @@ image: CHIXXXX.png  # Optional
 ### Adding Content
 
 * **General Content:** You can add any text, descriptions, or details about the CHI edition. You can refer to previous editions for reference.
-* **Headings:** Use <h2> HTML tags to format headings. The class=”head-text” should be mentioned. Example:
+
+* **Headings:** Use `<h2>` HTML tags to format headings. The `class=”head-text”` should be mentioned. Example:
 
 ```
 <h2 class="head-text"> Organizing Team </h2>
@@ -69,5 +75,7 @@ image: CHIXXXX.png  # Optional
 - Mango
 - Orange
 ```
+
+
 
 By following this format, you can easily update and maintain CHI edition pages on the website! 🚀
