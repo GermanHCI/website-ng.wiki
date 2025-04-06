@@ -5,3 +5,5 @@ Our goal is to make it easy for you to contribute content. Simply add or update 
 This wiki will guide you through the process, ensuring you can add or update content effortlessly. 
 
 **Let’s get started!**
+
+## General Details 
