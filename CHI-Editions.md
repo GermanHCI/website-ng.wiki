@@ -3,8 +3,10 @@ The website compiles information about past CHI editions on the Editions page. E
 
 ## The Editions Page
 
-> 📄 File Path: pages/germanhci@chi.md
-
+> 📄 File Path: 
+```
+pages/germanhci@chi.md
+```
 The front matter (the section at the top) should not be edited. It contains essential settings for displaying the page correctly.
 The content below the front matter can be updated to include new CHI editions.
 
@@ -31,7 +33,10 @@ Example:
 
 ## Each Edition’s Page
 
-> 📂 Folder Path: pages/editions/
+> 📂 Folder Path:
+```
+ pages/editions/
+```
 
 This folder contains separate markdown files for each CHI edition.
 
