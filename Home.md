@@ -6,4 +6,3 @@ This wiki will guide you through the process, ensuring you can add or update con
 
 **Let’s get started!**
 
-## General Details 
