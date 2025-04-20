@@ -26,4 +26,4 @@ Once all papers have been added, follow these steps to update the site:
 
 3. **Push the updated code to GitHub.**
 
-✅ **Publication tags ** (displayed in the search bar) are updated automatically—no manual updates required!
+✅ **Publication tags** (displayed in the search bar) are updated automatically—no manual updates required!
