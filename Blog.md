@@ -1,48 +1,78 @@
-The Blog is a new addition this site. It contains set of articles written by different German HCI researchers.
+# Blog
 
-## General Layout
-* Any new page created should have the extension '.md'
-* The file name should follow the format 'yyyy-mm-dd-name.md' . It should always be the date of publication followed by any name the author wishes to provide. If the name is two or more words '-' should be used instead of a space ' '.
-* The contents should always start with front matter on top then followed by the article body of the blog. 
-For example:
-File name : 2025-01-14-sample-template.md
-Content:\
-```
----
+The website supports two types of blog post layouts:
+- **Page layout** – for regular articles and written content  
+- **Video layout** – for posts focused on video content
+
+
+## 📝 Page Layout
+
+This is used for standard blog posts that may include text, images, and formatting.
+
+### 📄 Frontmatter Fields (Required)
+These must be included at the top of your markdown file:
+
+```yaml
 layout: page
-title: "Sample Blog"
----
-This is a sample blog
+title: "Your Blog Title"
+subheadline: "A brief summary or tagline"
+teaser: "Short teaser text shown on the blog overview"
 ```
 
-## Front matter
-Front Matter is ver important in Blog pages. It provides various options of adding content in different formats. Apart from the general front matters like layout, Title and so on. There are certain options specific to these blog pages. 
+### 🔖 Optional Fields
 
-### layout
-there are three options in Layout 
-* Page 
-* Page-fullwidth 
-* Video
+- **`tags`**:  
+  Adds descriptive tags at the bottom of the blog post. These help categorize and filter posts.
 
-### subheadline
-It is an additional sub-headline used along side the title. \
-Syntax: \
-```
-subheadline: "dummy headline content goes here"
-```
+- **`contentfile`**:  
+  This field is **required only if you're including images** in your post.  
+  - The value should be the **name of the image file** (or file that includes images).  
+  - The file must be placed inside the `assets/img/blog/` folder.  
+  - This feature allows the blog to load and display images correctly.
 
-### teaser
-Teaser is a small preview of the blog content that is visible in the home page and/or in the archive.\
-Syntax:\
+📌 **Note:**  
+The `contentfile` is a custom addition and **must be included** if your blog post contains images.
+
+📌 For full frontmatter options and examples, refer to:
 ```
-teaser: "Preview content goes here"
+_drafts/page_all_frontmatter.md
 ```
 
-### tags
-Tags are like social media hashtags. They tell the reader about the content in simple one word tags. They do have have any linked functionality. \
-Syntax: \
+# 🎬 Video Layout
+
+This layout is used for embedding video content in a simple and clean format.
+
+## 📄 Reference Template:
+- Check the sample file: 
 ```
-tags:
-    - HCI
-    - CHI'24 
+_drafts/video.md
 ```
+- Use this as a base when creating your own video blog post.
+
+## 🗂️ Creating a New Blog Post
+
+Follow these steps to add a new blog post:
+
+1. **File Naming Format**  
+   Name your blog post file using the following format:  
+```
+yyyy-mm-dd-your-post-name.md
+```
+**Example:**  
+```
+2025-04-30-new-interaction-designs.md
+```
+
+2. **Add the Frontmatter**  
+Include the required frontmatter fields depending on the layout you are using (`page` or `video`).
+
+3. **Write Your Content**  
+Add your article or description below the frontmatter section.
+
+4. **Add Images (if needed)**  
+- If your post includes images, set the `contentfile` field in the frontmatter.  
+- Make sure the referenced file is placed in the `assets/img/blog/` directory.
+
+
+💡 Example blogs and inspiration:
+[Feeling Responsive Blog Examples](https://phlow.github.io/feeling-responsive/blog/)
